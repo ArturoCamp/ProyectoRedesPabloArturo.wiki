@@ -18,5 +18,5 @@ Descripción: cliente ingresa IP del servidor y da click a conectar.
 ## Título: Envió de datos
 Descripción: Cliente ingresa al menú y selecciona el archivo que quiere enviar.
 
-
-
+##  Título: Confirmación 
+Descripción: El servidor recibe documento y lo envía a una carpeta con el nombre del cliente.
