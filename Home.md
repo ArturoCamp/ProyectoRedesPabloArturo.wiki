@@ -6,3 +6,8 @@ El proyecto se realiza para el control de usuarios y envió de archivos, para La
 
 Cuenta con dos proyectos realizados en JAVA donde ServidorRedes cuenta con una interfaz para crear usuarios y recibe los datos que envian los clientes, en proyectoRedes la vista cuanta con una primera face de autentificación de datos y luego con la IP podemos conectar al servidor y enviar los documentos requeridos.
 
+Objetivo:
+
+-Identificar los componentes necesarios para la creación de FTP, para obtener el resultado requerido y elaboración del proyecto.
+
+
