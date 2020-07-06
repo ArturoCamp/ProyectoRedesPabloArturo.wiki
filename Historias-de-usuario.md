@@ -1,22 +1,25 @@
-# Servidor
-## Título: Menú e ingreso de datos
-Descripción: Usuario del servidor ingresa al menú y agrega los datos de un nuevo cliente, con nombre y contraseña, el nombre no puede repetirse.
+# Administrador
+## Yo como Administrador
+## Quiero: Ingresar nuevos clientes
+## Para: puedan ingresar al sistema
 
-## Título: Servidor y espera
-Descripción: El servidor espera el envió de archivos desde el cliente.
+## Yo como Administrador
+## Quiero: Crear directorios
+## Para: Guardar los archivos enviados 
 
-## Título: Llegada de archivo
-Descripción: El archivo que llega al servidor se guarda en una carpeta con el nombre del usuario.
+## Yo como Administrador
+## Quiero: Recibir archivos
+## Para: Gestionar proyecto
 
 # Cliente
-## Título: Ingreso del Cliente
-Descripción: Cliente ingresa sus datos(nombre y contraseña), da aceptar y se verifica el usuario.
+## Yo como Cliente
+## Quiero: Poner iniciar sesión
+## Para: Interactuar con el sistema.
 
-## Título: Ingresa IP del servidor 
-Descripción: cliente ingresa IP del servidor y da click a conectar.
+## Yo como Cliente
+## Quiero: Ingresar IP servidor
+## Para: Enviar archivos
 
-## Título: Envió de datos
-Descripción: Cliente ingresa al menú y selecciona el archivo que quiere enviar.
-
-##  Título: Confirmación 
-Descripción: El servidor recibe documento y lo envía a una carpeta con el nombre del cliente.
+## Yo como Cliente
+## Quiero: Seleccionar archivo
+## Para: Almacenar archivo en el servidor 
