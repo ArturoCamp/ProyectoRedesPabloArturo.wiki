@@ -18,7 +18,7 @@ Quiero: Recibir archivos
 Para: Gestionar proyecto
 
 # Cliente
-###Yo como Cliente
+### Yo como Cliente
 
 Quiero: Poner iniciar sesión
 
