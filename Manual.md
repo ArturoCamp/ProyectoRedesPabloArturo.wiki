@@ -33,3 +33,10 @@ En este punto el usuario debe de decidir que acción tomar si es de cargar un ar
 ![Menu](https://user-images.githubusercontent.com/28734171/86692731-4679b580-bfc7-11ea-9b65-752967007701.PNG)
 
 
+## Opción de Cargar
+AL elegir esta opción se va a desplegar una ventana donde vamos a elegir el archivo que deseamos guardar en el servidor FTP .
+
+
+![GuardarArchivo](https://user-images.githubusercontent.com/28734171/86706776-7c716680-bfd4-11ea-91e3-0a532921a961.PNG)
+
+
