@@ -15,4 +15,11 @@ Debemos contar con el proyecto en el IDE y ejecutar, podemos visualizar una inte
 Una vez enviado del documento podemos verificar dicha acción, debemos ir a la carpeta donde se encuentra el proyecto ServidorRedes y ... ingresamos y vemos carpetas con los nombres de los usuarios, acedemos a la correspondiente y vemos el archivo que se envió. 
 ## Inicio De Seccion
 En esta seccion el usuario tiene que ingresar sus credenciales de usuario previamente registradas para poder acceder a la siguiente ventana.
-![](file:///C:/Users/Pablo/Desktop/VentanaCliente.PNG) 
+![VentanaCliente](https://user-images.githubusercontent.com/28734171/86691153-cd2d9300-bfc5-11ea-8f14-69dfb5d5b0d7.PNG)
+
+
+## Menú de Opciones 
+En este punto el usuario debe de decidir que acción tomar si es de cargar un archivo o guardar un archivo.
+![Menu](https://user-images.githubusercontent.com/28734171/86692731-4679b580-bfc7-11ea-9b65-752967007701.PNG)
+
+
