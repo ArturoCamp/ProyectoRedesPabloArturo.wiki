@@ -13,11 +13,19 @@ Al tener el proyecto listo en nuestro IDE podemos ejecutar y ver como se abre un
 Debemos contar con el proyecto en el IDE y ejecutar, podemos visualizar una interfaz gráfica con datos para verificar la cuenta que deseamos utilizar.Ejemplo Nombre:Pedro, Contraseña: 1234. Una vez los datos verificados nos dará acceso a la otra vista donde tenemos un espacio para ingresar la IP del servidor y un botón donde al ingresar el dato podemos dar click y confirmará la conexión, en la parte superior izquierda tenemos un menú con la opción de para enviar el documentos que necesitemos, nos abre un buscador y debemos seleccionar el archivo.
 ## Verificación de datos en el ServidorRedes.
 Una vez enviado del documento podemos verificar dicha acción, debemos ir a la carpeta donde se encuentra el proyecto ServidorRedes y ... ingresamos y vemos carpetas con los nombres de los usuarios, acedemos a la correspondiente y vemos el archivo que se envió. 
-## Inicio De Seccion
-En esta seccion el usuario tiene que ingresar sus credenciales de usuario previamente registradas para poder acceder a la siguiente ventana.
+##Cliente
+## Inicio De Sección
+En esta sección el usuario tiene que ingresar sus credenciales de usuario previamente registradas para poder acceder a la siguiente ventana.
 
 
 ![VentanaCliente](https://user-images.githubusercontent.com/28734171/86691153-cd2d9300-bfc5-11ea-8f14-69dfb5d5b0d7.PNG)
+
+
+
+## IP
+
+![CapturaIp](https://user-images.githubusercontent.com/28734171/86696887-1df3ba80-bfcb-11ea-9eeb-d5b32c9b0492.PNG)
+
 
 
 ## Menú de Opciones 
