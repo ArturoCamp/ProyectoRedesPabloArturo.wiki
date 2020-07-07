@@ -41,3 +41,10 @@ AL elegir esta opción se va a desplegar una ventana donde vamos a elegir el arc
 ![GuardarArchivo](https://user-images.githubusercontent.com/28734171/86706776-7c716680-bfd4-11ea-91e3-0a532921a961.PNG)
 
 
+## Servidor
+
+## Ingresar Usuarios
+
+Esta interfaz la encontramos cuando corremos el servidor se va a desplegar un formulario donde ingresamos datos del usuario que se guardan en la base de datos.
+
+![ingresarUsuario](https://user-images.githubusercontent.com/28734171/86708831-8c8a4580-bfd6-11ea-93ec-abbb4cd66684.PNG)
