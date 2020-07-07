@@ -23,6 +23,7 @@ En esta sección el usuario tiene que ingresar sus credenciales de usuario previ
 
 
 ## IP
+En esta ventana vamos agregar la ip del servidor para poder tener coneccion con el servidor y poder enviar los archivos y revisarlos.
 
 ![CapturaIp](https://user-images.githubusercontent.com/28734171/86696887-1df3ba80-bfcb-11ea-9eeb-d5b32c9b0492.PNG)
 
